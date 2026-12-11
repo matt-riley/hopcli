@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.20](https://github.com/matt-riley/hopcli/compare/v0.2.19...v0.2.20) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.27.5 for stdlib vulnerabilities ([#129](https://github.com/matt-riley/hopcli/issues/129)) ([26b35b8](https://github.com/matt-riley/hopcli/commit/26b35b83dbef8a82edcb7d05cb614e3ced2ff547))
+
 ## [0.2.19](https://github.com/matt-riley/hopcli/compare/v0.2.18...v0.2.19) (2026-12-09)
 
 

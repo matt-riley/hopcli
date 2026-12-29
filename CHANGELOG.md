@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.21](https://github.com/matt-riley/hopcli/compare/v0.2.20...v0.2.21) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** update weekly patch and digest updates ([5a71c5b](https://github.com/matt-riley/hopcli/commit/5a71c5b4bc2973110a76234af97dc7d05f913688))
+
 ## [0.2.20](https://github.com/matt-riley/hopcli/compare/v0.2.19...v0.2.20) (2026-12-15)
 
 

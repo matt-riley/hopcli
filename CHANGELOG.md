@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.22](https://github.com/matt-riley/hopcli/compare/v0.2.21...v0.2.22) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update weekly minor and pin updates ([#133](https://github.com/matt-riley/hopcli/issues/133)) ([42d5447](https://github.com/matt-riley/hopcli/commit/42d5447dc7f6dd692c3f07db1bedda24f12e1175))
+
 ## [0.2.21](https://github.com/matt-riley/hopcli/compare/v0.2.20...v0.2.21) (2026-12-29)
 
 

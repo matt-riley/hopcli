@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.23](https://github.com/matt-riley/hopcli/compare/v0.2.22...v0.2.23) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** update charm.land/bubbletea/v2 to v2.4.2 ([#137](https://github.com/matt-riley/hopcli/issues/137)) ([e706966](https://github.com/matt-riley/hopcli/commit/e70696626961cc09a07a6451d435ffd738f55a89))
+
 ## [0.2.22](https://github.com/matt-riley/hopcli/compare/v0.2.21...v0.2.22) (2026-12-31)
 
 
